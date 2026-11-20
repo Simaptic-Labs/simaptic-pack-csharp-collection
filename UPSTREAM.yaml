@@ -36,3 +36,12 @@ sources:
     license: BSD-2-Clause
     path: ''
     repo: https://github.com/riskydissonance/SharpCookieMonster
+  WebSocket4NetShim:
+    author: Kerry Jiang (shim)
+    commit: 56ca74085516f1c1d402fe1b990bea5568045b9e
+    differs:
+      - WebSocket4NetShim.cs
+    excluded: []
+    license: none
+    path: ''
+    repo: https://github.com/kerryjiang/WebSocket4Net

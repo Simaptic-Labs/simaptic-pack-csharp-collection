@@ -1,0 +1,11 @@
+WebSocket4NetShim — Minimal API-compatible shim for WebSocket4Net
+
+This is NOT the original WebSocket4Net library. It is a minimal shim that
+provides the subset of the WebSocket4Net API used by SharpCookieMonster,
+implemented on top of System.Net.WebSockets.ClientWebSocket (.NET 4.5+).
+
+The original WebSocket4Net is authored by Kerry Jiang and is available at:
+  https://github.com/kerryjiang/WebSocket4Net
+
+The original is licensed under the Apache License 2.0.
+This shim is redistributed with attribution to the original project.
