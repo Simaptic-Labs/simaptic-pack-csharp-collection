@@ -45,3 +45,7 @@ sources:
     license: none
     path: ''
     repo: https://github.com/kerryjiang/WebSocket4Net
+references:
+  - file: SearchOutlook/references/com/Microsoft.Office.Interop.Outlook.dll
+    source: Flangvik/SearchOutlook@5d761946555548ad387030a3927590287ee3b48f:SearchOutlook/Microsoft.Office.Interop.Outlook.dll
+    sha256: b629ee28929ca972672c690ff25d7a80b4cab001a891de7ca310982a1149cfa5
