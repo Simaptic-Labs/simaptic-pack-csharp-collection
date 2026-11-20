@@ -30,7 +30,7 @@ options:
 csharp:
   UnsafeCompile: false
   CompatibleDotNetVersions:
-    - Net461
+    - Net46
   Code: |
     using System;
     using System.IO;
@@ -106,7 +106,7 @@ csharp:
       Location: SearchOutlook\
       Language: CSharp
       CompatibleDotNetVersions:
-        - Net461
+        - Net46
       ReferenceAssemblies:
         - Name: Microsoft.Office.Interop.Outlook
           Location: com/Microsoft.Office.Interop.Outlook.dll
