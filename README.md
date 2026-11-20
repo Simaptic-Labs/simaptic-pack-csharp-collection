@@ -22,4 +22,11 @@ exact upstream commit recorded in [`UPSTREAM.yaml`](UPSTREAM.yaml).
 | `pack/module_source/csharp/StickyNotesExtract` | [V1V1/SharpScribbles](https://github.com/V1V1/SharpScribbles) | [`c3b56b0`](https://github.com/V1V1/SharpScribbles/tree/c3b56b05f5f9d72077b4356b5c8ecb8cf17eaeea) | none |
 | `pack/module_source/csharp/ThunderFox` | [V1V1/SharpScribbles](https://github.com/V1V1/SharpScribbles) | [`c3b56b0`](https://github.com/V1V1/SharpScribbles/tree/c3b56b05f5f9d72077b4356b5c8ecb8cf17eaeea) | none |
 | `pack/module_source/csharp/WebSocket4NetShim` | [kerryjiang/WebSocket4Net](https://github.com/kerryjiang/WebSocket4Net) | [`56ca740`](https://github.com/kerryjiang/WebSocket4Net/tree/56ca74085516f1c1d402fe1b990bea5568045b9e) | none |
+
+### Reference assemblies
+
+| Assembly | Source | License | Author |
+|---|---|---|---|
+| `com/Microsoft.Office.Interop.Outlook.dll` | upstream `Flangvik/SearchOutlook@5d761946555548ad387030a3927590287ee3b48f:SearchOutlook/Microsoft.Office.Interop.Outlook.dll` | none | Flangvik |
+
 <!-- sources:end -->
