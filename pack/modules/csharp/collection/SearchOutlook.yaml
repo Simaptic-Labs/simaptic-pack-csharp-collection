@@ -30,7 +30,7 @@ options:
 csharp:
   UnsafeCompile: false
   CompatibleDotNetVersions:
-    - Net40
+    - Net461
   Code: |
     using System;
     using System.IO;
@@ -106,8 +106,15 @@ csharp:
       Location: SearchOutlook\
       Language: CSharp
       CompatibleDotNetVersions:
-        - Net40
-      ReferenceAssemblies: []
+        - Net461
+      ReferenceAssemblies:
+        - Name: Microsoft.Office.Interop.Outlook
+          Location: com/Microsoft.Office.Interop.Outlook.dll
+          Source:
+            Committed:
+              Upstream: Flangvik/SearchOutlook@5d761946555548ad387030a3927590287ee3b48f:SearchOutlook/Microsoft.Office.Interop.Outlook.dll
+          Sha256: b629ee28929ca972672c690ff25d7a80b4cab001a891de7ca310982a1149cfa5
+          Deploy: EmbedInterop
       EmbeddedResources: []
   ReferenceAssemblies: []
   EmbeddedResources: []
