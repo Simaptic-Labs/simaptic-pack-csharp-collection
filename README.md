@@ -28,5 +28,4 @@ exact upstream commit recorded in [`UPSTREAM.yaml`](UPSTREAM.yaml).
 | Assembly | Source | License | Author |
 |---|---|---|---|
 | `com/Microsoft.Office.Interop.Outlook.dll` | upstream `Flangvik/SearchOutlook@5d761946555548ad387030a3927590287ee3b48f:SearchOutlook/Microsoft.Office.Interop.Outlook.dll` | none | Flangvik |
-
 <!-- sources:end -->
